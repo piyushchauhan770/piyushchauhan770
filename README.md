@@ -67,6 +67,15 @@ Building my skills in programming, web development and technology.
 ### ✨ Learning something new every day. Building my future one commit at a time. 🚀
 
 </div>
+<h2 align="center">🐍 My GitHub Contribution Snake</h2>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/piyushchauhan770/piyushchauhan770/output/github-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/piyushchauhan770/piyushchauhan770/output/github-snake.svg">
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/piyushchauhan770/piyushchauhan770/output/github-snake.svg">
+  </picture>
+</div>
 
 
 <!--
