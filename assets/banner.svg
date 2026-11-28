@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="240">
+  <rect width="900" height="240" rx="20" fill="#050816"/>
+  <text x="50" y="100" fill="#00F5FF" font-size="24" font-family="monospace">HELLO WORLD!</text>
+  <text x="50" y="155" fill="white" font-size="42" font-family="Arial" font-weight="bold">PIYUSH CHAUHAN</text>
+  <text x="50" y="200" fill="#7B61FF" font-size="22" font-family="monospace">Aspiring Software Developer 🚀</text>
+</svg>
