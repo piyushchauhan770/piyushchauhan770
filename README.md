@@ -1,5 +1,8 @@
-
 <div align="center">
+  <img src="https://raw.githubusercontent.com/piyushchauhan770/piyushchauhan770/main/assets/banner.svg" width="100%" />
+</div>
+
+<br/>
 
 # Hey, I'm Piyush Chauhan 👋
 
