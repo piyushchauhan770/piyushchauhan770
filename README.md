@@ -4,8 +4,6 @@
 
 <br/>
 
-# Hey, I'm Piyush Chauhan 👋
-
 ### 💻 Aspiring Software Developer | BSc IT Student
 
 Building my skills in programming, web development and technology.
