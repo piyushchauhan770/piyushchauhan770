@@ -77,7 +77,9 @@ Building my skills in programming, web development and technology.
     <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/piyushchauhan770/piyushchauhan770/output/github-snake.svg">
   </picture>
 </div>
-
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=piyushchauhan770&label=Profile%20Views&color=00F5FF&style=for-the-badge" alt="Profile Views" />
+</div>
 
 <!--
 **piyushchauhan770/piyushchauhan770** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
