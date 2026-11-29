@@ -103,15 +103,3 @@ Learning, Building & Growing 🚀
 piyush@github:~$ echo "Never stop learning."
 Never stop learning. 💻
 
-### Step 3 — Commit
-
-- **Commit message:** `Add developer terminal section`
-- **Commit directly to main**
-- Click **Commit changes**
-
-<AsyncImageGroup layout="carousel" aspectRatio="16:9" query="GitHub README markdown dark theme terminal bash code block developer profile aesthetic" />
-
-Isse tumhari profile mein ek proper terminal-style section aa jayega. 🔥
-
-Ho jaaye toh `next` bolna — phir hum tumhare GitHub profile mein **Featured Projects section** banayenge, jo professional portfolio ke liye sabse useful upgrade hai. 🚀
-
