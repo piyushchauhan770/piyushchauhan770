@@ -102,8 +102,7 @@ Learning, Building & Growing 🚀
 
 piyush@github:~$ echo "Never stop learning."
 Never stop learning. 💻
----
-
+```
 ## 🚀 Featured Projects
 
 <table>
