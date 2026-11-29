@@ -80,18 +80,38 @@ Building my skills in programming, web development and technology.
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=piyushchauhan770&label=Profile%20Views&color=00F5FF&style=for-the-badge" alt="Profile Views" />
 </div>
+---
 
-<!--
-**piyushchauhan770/piyushchauhan770** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 💻 Developer Terminal
 
-Here are some ideas to get you started:
+```bash
+piyush@github:~$ whoami
+Aspiring Software Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+piyush@github:~$ education
+SY BSc IT Student
+
+piyush@github:~$ interests
+Software Development | Web Development | Technology
+
+piyush@github:~$ currently_learning
+Java | Python | Web Development | SQL
+
+piyush@github:~$ status
+Learning, Building & Growing 🚀
+
+piyush@github:~$ echo "Never stop learning."
+Never stop learning. 💻
+
+### Step 3 — Commit
+
+- **Commit message:** `Add developer terminal section`
+- **Commit directly to main**
+- Click **Commit changes**
+
+<AsyncImageGroup layout="carousel" aspectRatio="16:9" query="GitHub README markdown dark theme terminal bash code block developer profile aesthetic" />
+
+Isse tumhari profile mein ek proper terminal-style section aa jayega. 🔥
+
+Ho jaaye toh `next` bolna — phir hum tumhare GitHub profile mein **Featured Projects section** banayenge, jo professional portfolio ke liye sabse useful upgrade hai. 🚀
+
