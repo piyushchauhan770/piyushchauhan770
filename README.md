@@ -102,4 +102,52 @@ Learning, Building & Growing 🚀
 
 piyush@github:~$ echo "Never stop learning."
 Never stop learning. 💻
+---
 
+## 🚀 Featured Projects
+
+<table>
+<tr>
+<td width="50%">
+
+### 🌐 Web Development
+Building responsive and interactive websites using HTML, CSS and JavaScript.
+
+</td>
+<td width="50%">
+
+### ☕ Java Projects
+Learning Java and building beginner-friendly programming projects.
+
+</td>
+</tr>
+
+<tr>
+<td width="50%">
+
+### 🐍 Python Projects
+Exploring Python through logic building and creative coding.
+
+</td>
+<td width="50%">
+
+### 🗄️ Database Projects
+Learning SQL and working with databases.
+
+</td>
+</tr>
+</table>
+---
+
+## 📊 GitHub Activity
+
+![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=piyushchauhan770&theme=tokyo-night)
+---
+
+## ✨ Developer Mindset
+
+> "Great things are built one line of code at a time."
+
+💡 Learn something new every day  
+💻 Build projects, not just tutorials  
+🚀 Keep improving, never stop
